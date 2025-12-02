@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44514571221",
+    "project_id": "santillan-diego-pruebas",
+    "storage_bucket": "santillan-diego-pruebas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44514571221:android:509ddc56446a997a2d835c",
+        "android_client_info": {
+          "package_name": "santillan.diego.pruebas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAL0apdgjiumiiPfUnxZOh6iWNyyLPhUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
